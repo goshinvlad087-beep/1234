@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "name": "ArtVil 1.21.4",
+    "type": "Fabric",
+    "status": "Стабильная",
+    "title": "ARTVIL",
+    "description": "Приватный клиент для Minecraft 1.21.4 на Fabric. Офлайн-сборка с встроенной Java.",
+    "folder": "ArtVil",
+    "downloadUrl": "https://CHANGE-ME/artvil-client.zip",
+    "exePath": "ArtVil.exe"
+  }
+]
